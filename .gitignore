@@ -31,3 +31,6 @@ campaigns/
 *.toc
 *.bbl
 *.blg
+
+# Figures rebuilt from the result tables (not versioned)
+preliminary/figures/*.png

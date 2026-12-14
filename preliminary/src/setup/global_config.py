@@ -5,7 +5,10 @@ import os, time, json, hashlib, shutil, gc, re, math, random
 
 # Canonical, repository-local data layout.  An explicit DATA_ROOT_OVERRIDE may
 # point to another directory with the same KG/Constraints/Rules structure.
-_DATA_BASE = Path(os.environ.get("DATA_ROOT_OVERRIDE", str(Path(_persist_base) / "data"))).resolve()
+_local_data = Path(_persist_base) / "data"
+if not _local_data.is_dir() and (Path(_persist_base).parent / "data").is_dir():
+    _local_data = Path(_persist_base).parent / "data"   # shared data/ at the repository root
+_DATA_BASE = Path(os.environ.get("DATA_ROOT_OVERRIDE", str(_local_data))).resolve()
 
 def _candidate_dataset_config(root):
     return {
