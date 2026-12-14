@@ -1,0 +1,121 @@
+{
+  "protocol_version": "CoNSRAG-IC-v1.5",
+  "code_revision": "REPLACE_WITH_COMMIT_OR_ARCHIVE_HASH",
+  "environment_lock": "requirements-lock.txt",
+  "artifacts": [
+    {
+      "path": "graphs/complete_kg.nt",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "rules/frozen_rules.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "groundings/frozen_groundings.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "shapes/shapes.ttl",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "questions/question_manifest.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    }
+  ],
+  "question_manifest": "questions/question_manifest.json",
+  "required_question_fields": [
+    "qid",
+    "kg",
+    "topic",
+    "relation",
+    "removed_triple",
+    "gold_answers",
+    "split",
+    "prompt_hash"
+  ],
+  "integrity": {
+    "duplicate_qids": null,
+    "split_overlap_count": null,
+    "removed_head_leakage_count": null,
+    "missing_required_body_count": null
+  },
+  "rule_grounding_audit": {
+    "untraced_candidate_count": null,
+    "missing_rule_provenance_count": null,
+    "missing_grounding_id_count": null,
+    "forbidden_body_leakage_count": null
+  },
+  "question_audit": {
+    "answer_leakage_count": null,
+    "alias_leakage_count": null,
+    "relation_mismatch_count": null,
+    "unreproducible_answer_set_count": null
+  },
+  "backward_chaining_audit": {
+    "n_questions": null,
+    "n_with_any_candidate": null,
+    "n_with_target_relation_candidate": null,
+    "n_with_gold_answer_candidate": null,
+    "n_with_valid_proof": null,
+    "candidate_trace_mismatch_count": null,
+    "proof_trace_mismatch_count": null,
+    "counter_reconciliation_errors": null
+  },
+  "shacl_min_distinct_prompt_changed_qids": 20,
+  "shacl_audit": {
+    "fixture_test_failures": null,
+    "signature_canonicalization_errors": null,
+    "baseline_delta_accounting_errors": null,
+    "covered_candidate_count": null,
+    "tested_candidate_count": null,
+    "distinct_qids_prompt_changed": null,
+    "prompt_changed_qids": [],
+    "shapes": [
+      {
+        "name": "REPLACE_SHAPE_NAME",
+        "semantic_review": false,
+        "false_flag_rate_reported": false
+      }
+    ]
+  },
+  "paired_prompt_audit": {
+    "qid_set_mismatch_count": null,
+    "settings_mismatch_count": null,
+    "context_budget_mismatch_count": null,
+    "control_construction_errors": null,
+    "unintended_prompt_differences_count": null,
+    "status_placebo_multiset_mismatch_count": null,
+    "v24_reproduction_hash_mismatch_count": null
+  },
+  "required_gates": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "arms": [
+    "G1",
+    "N1",
+    "N1-PL",
+    "N1-PS",
+    "N1-RFACT",
+    "N1-SA",
+    "N1-SP"
+  ],
+  "shape_files": [
+    {
+      "graph": "REPLACE",
+      "local_path": "REPLACE",
+      "sha256_local": "REPLACE",
+      "official_repo": "https://github.com/SDM-TIB/CoPCA",
+      "official_commit": "REPLACE",
+      "sha256_official": "REPLACE",
+      "where_and_targets_equivalent": null
+    }
+  ]
+}

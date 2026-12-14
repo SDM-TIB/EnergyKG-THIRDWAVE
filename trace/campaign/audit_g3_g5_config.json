@@ -1,0 +1,43 @@
+{
+ "tau": 0.4,
+ "cap": 30,
+ "max_candidates": 8,
+ "max_proofs": 2000,
+ "prove_budget": null,
+ "k_min": 20,
+ "shape_report": "/home/admhamza/consrag_v12/SHAPES_VS_COPCA_REPORT.json",
+ "kgs": {
+  "DB100K": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/DB100K/DB100K.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/test_questions.json",
+   "rules": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_DB100K.csv",
+   "shapes": "/home/admhamza/EnergyKG-THIRDWAVE/data/Constraints/DB100K/db100k.ttl",
+   "historical_groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/groundings_E2.json",
+   "delta_reference_pyshacl": false
+  },
+  "YAGO3-10": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/YAGO3-10/YAGO3-10.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/test_questions.json",
+   "rules": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_YAGO3-10.csv",
+   "shapes": "/home/admhamza/EnergyKG-THIRDWAVE/data/Constraints/YAGO3-10/YAGO3-10.ttl",
+   "historical_groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/groundings_E2.json",
+   "delta_reference_pyshacl": false
+  },
+  "FrenchRoyalty": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/FrenchRoyalty/french_royalty.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/test_questions.json",
+   "rules": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_FrenchRoyalty.csv",
+   "shapes": "/home/admhamza/EnergyKG-THIRDWAVE/data/Constraints/FrenchRoyalty/FrenchRoyalty.ttl",
+   "historical_groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+   "delta_reference_pyshacl": true
+  }
+ },
+ "code_archive_note": "optional: set code_archive to the tar.gz this package came from",
+ "_params_note": "max_proofs=2000, prove_budget=null reproduce the v24 ORIG generator (RND uses 200/40)",
+ "run_fixture_tests": true,
+ "delta_reference_sample": 15,
+ "semantic_reviews": "/home/admhamza/consrag_v12/semantic_reviews.json",
+ "delta_reference_time_budget_s": 900,
+ "delta_reference_call_timeout_s": 600,
+ "collision_decisions": "/home/admhamza/consrag_v12/collision_decisions.json"
+}

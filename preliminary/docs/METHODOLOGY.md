@@ -11,7 +11,7 @@ banners, not just against this text.
 RDF graphs are parsed from their canonical RDF files: FrenchRoyalty from Turtle (`.ttl`), and DB100K/YAGO3-10 from N-Triples (`.nt`). `rdf:type` triples are excluded from the
 semantic QA pool but retained in the RDF graph used for SHACL (SHACL shapes
 can target by class). Literal-valued objects are detected via RDF term type
-(`isinstance(o, rdflib.Literal)`), not via a string-prefix heuristic — an
+(`isinstance(o, rdflib.Literal)`), not via a string-prefix heuristic, an
 earlier version's string-based check never actually excluded any literal
 (verified empirically: `str(rdflib.Literal(...))` never begins with a quote
 character). RDF iteration is explicitly sorted before any downstream
@@ -25,13 +25,13 @@ this pipeline, except where noted). Rule parsing is lossless after excluding exp
 row gates the affected dataset rather than being silently dropped. AMIE log
 footer lines mistakenly concatenated into a rules CSV export are explicitly
 detected and excluded, logged separately, never treated as parse failures.
-`PCA ≥ 0.4` is the threshold for E2/E5/E7 candidate generation,
+`PCA >= 0.4` is the threshold for E2/E5/E7 candidate generation,
 matching BRINK's own AMIE3 invocation (`-minpca 0.4`). This is a different
 quantity from CoPCA's own internal "PCA_valid/PCA_invalid" (computed from
-TravSHACL-validated triple counts, thresholded at 0.75) — the two are never
+TravSHACL-validated triple counts, thresholded at 0.75), the two are never
 conflated in this pipeline or its reporting.
 
-## 3. Benchmark construction — a BRINK-style adaptation
+## 3. Benchmark construction, a BRINK-style adaptation
 
 This is **not** a byte-for-byte reproduction of BRINK's own construction
 script. Deliberate, documented differences:
@@ -48,7 +48,7 @@ script. Deliberate, documented differences:
    "Question Entity," with the other as the answer. This pipeline always
    anchors to the subject, halving the linguistic direction space of
    generated questions relative to BRINK. This is a frozen, deliberate
-   choice for this benchmark, not a claim of exact BRINK conformance —
+   choice for this benchmark, not a claim of exact BRINK conformance
    changing it would require regenerating and refreezing every question,
    invalidating all existing SHA-256 fingerprints and results.
 4. **No answer-frequency downsampling.** The released BRINK pipeline
@@ -57,7 +57,7 @@ script. Deliberate, documented differences:
 5. A **BRINK §3.2-compliant safety guard** on triple removal is enforced
    explicitly: a candidate is only eligible for removal if its own head
    never appears as a body atom (a required proof) of another grounding in
-   the pool — preventing one benchmark question's removal from silently
+   the pool, preventing one benchmark question's removal from silently
    breaking another question's intended reasoning path.
 
 Every frozen split is fingerprinted (SHA-256 of the pool, SHA-256 of the
@@ -65,7 +65,7 @@ train/val/test assignment) so that two independent runs against the same
 source data can be verified to have produced the exact same benchmark before
 any new result is compared to an existing one.
 
-## 4. Question generation — a BRINK-style adaptation
+## 4. Question generation, a BRINK-style adaptation
 
 An LLM is asked to phrase a natural-language question from the removed
 triple's subject and relation (matching BRINK's own use of an LLM for this
@@ -79,7 +79,7 @@ sentence-template fallback fires if either check fails, so a test question is
 never silently dropped. Each question records whether it was LLM-phrased or
 template-generated (`question_source`), for full provenance.
 
-## 5. Neuro-symbolic inference — a two-stage, hybrid process
+## 5. Neuro-symbolic inference, a two-stage, hybrid process
 
 This is the part most easily mischaracterized, so it is stated precisely:
 
@@ -88,8 +88,8 @@ This is the part most easily mischaracterized, so it is stated precisely:
   pool of every fact each rule could possibly produce.
 - **Stage 2 (per question, backward chaining):** for a specific question,
   the pool is filtered to candidates about the question's topic entity, then
-  each candidate is **proven** — a recursive, SLD-resolution-style backward
-  chain — using only the facts available in the **incomplete** graph for
+  each candidate is **proven**, a recursive, SLD-resolution-style backward
+  chain, using only the facts available in the **incomplete** graph for
   that question. A candidate with no valid proof is discarded before it ever
   reaches the SHACL gate.
 
@@ -104,7 +104,7 @@ the context budget) are kept.
 Before a symbolic candidate is shown to the LLM, check it against the
 dataset's authoritative CoPCA `.ttl` SHACL shapes. CoPCA's own
 `targets_valid.log` / `targets_violated.log` files are **never** treated as
-shape graphs or as a source of admissibility decisions — they are consulted
+shape graphs or as a source of admissibility decisions, they are consulted
 only as an audit cross-check (see 6.3), logged, never decisive.
 
 ### 6.2 The corrected differential gate ($\Delta$SHACL)
@@ -113,7 +113,7 @@ An initial implementation tested only
 `SHACL(G_incomplete + candidate) = conforms`. A dedicated causal audit
 (FrenchRoyalty/OneHop, 89 rejected candidates) found that 80/89 (89.9%) of
 rejections were caused by a violation already present on the candidate's
-focus node **before** the candidate was added — the candidate was not
+focus node **before** the candidate was added, the candidate was not
 responsible. The corrected gate compares the **set of validation-result
 signatures** (focus node, source shape, result path, source constraint
 component, value, severity) before and after adding the candidate; the
@@ -129,7 +129,7 @@ gap.
 - **Reference-log cross-check:** `reference_status()` was intended to
   cross-check a candidate against CoPCA's own valid/violated logs, but those
   logs only ever yield flat extracted terms, not structured triples (see
-  `Constraints/copca_reference_logs.py`) — an exact-triple comparison was
+  `Constraints/copca_reference_logs.py`), an exact-triple comparison was
   never actually possible, so this always returns `"unknown"` by design.
   This has zero impact on any result: it is explicitly audit-only, and
   $\Delta$SHACL is the sole authoritative decision. See
@@ -141,7 +141,7 @@ gap.
   during a later code review, to have been silently vacuous in
   $\Delta$SHACL specifically (`validate_fact_shacl_delta()` never populated
   the field the diagnostic read, so it always reported "verified" without
-  actually checking) — fixed to compute and report it for real; the
+  actually checking), fixed to compute and report it for real; the
   deprecated `validate_fact_shacl()` always had a working version of this
   same check.
 - **Soundness audit:** across 172+ manually and programmatically audited
@@ -157,7 +157,7 @@ such as this'`, causing every candidate to resolve as `unresolved` rather
 than `valid`/`invalid`. Confirmed working correctly under **Python 3.10.12**
 (a persistent GCE VM); confirmed failing under **Python 3.12.13** (a default
 Kaggle kernel), with identical `rdflib` (7.6.0) and `pyshacl` (0.40.1)
-versions on both — the difference is the Python interpreter version itself,
+versions on both, the difference is the Python interpreter version itself,
 not a library version mismatch. No fix has been found; the practical
 workaround is to run any condition that depends on real SHACL admissibility
 (E7) only on a Python 3.10 environment, and to
@@ -206,7 +206,7 @@ See the main `README.md` for the condition table. Implementation notes:
 Local, deterministic (temperature 0) generation with Qwen2.5-3B and
 Llama-3.1-8B by default, no external API dependency. An optional remote
 backend (`--backend api`) sends the same messages to any OpenAI-compatible
-chat-completions endpoint instead, still at temperature 0 -- though
+chat-completions endpoint instead, still at temperature 0, though
 determinism then also depends on the provider's own guarantees, which this
 pipeline cannot verify. The API key is read once from `LLM_API_KEY` (or
 `--api-key`) and is never printed, logged, or written to a checkpoint.
@@ -229,13 +229,13 @@ Metrics (Hits@Any, Hits@Hard, HHR, Precision, Recall, F1) follow the BRINK evalu
 - **A redundant-computation performance issue was found and fixed:**
   the per-question evidence-construction function computed the full
   symbolic-inference-and-SHACL pipeline from scratch on every call, once per
-  condition — meaning the same expensive computation was silently redone up
-  to eight times per question (once for each of E0–E7). Fixed
+  condition, meaning the same expensive computation was silently redone up
+  to eight times per question (once for each of E0 to E7). Fixed
   with a per-question memoization cache, scoped to the current
   (dataset, retriever, model) combination; this changes nothing about what
   is computed or written, only how many times.
 - A separate, real performance bug (a full-graph rebuild on every SHACL call)
-  caused an 8× slowdown on DB100K specifically; fixed by caching the
+  caused an 8 x slowdown on DB100K specifically; fixed by caching the
   triple-list conversion once per dataset.
 - A memory-exhaustion incident (kernel OOM at ~28.5 GB resident on a 29 GB
   VM, after several hours of continuous SHACL validation) led to resizing
@@ -256,22 +256,22 @@ architectural, not score-based.
 
 | Criterion | KG-RAG literature | BRINK | CoPCA / NS-KG | This work |
 |---|---|---|---|---|
-| Complete KG | ✓ | ✓ | ✓ | ✓ |
-| Deliberate incompleteness | -- | ✓ | ✓ | ✓ |
-| Hard-answer evaluation | -- | ✓ | -- | ✓ |
-| Hits@Any / Hits@Hard / HHR | rare | ✓ | -- | ✓ |
-| Precision / Recall / F1 | variable | ✓ | -- | ✓ |
-| Rule mining | variable | AMIE3 | ✓ | ✓ |
-| Symbolic candidate generation | variable | indirect | ✓ | ✓ |
-| Explicit candidate proof | variable | benchmark construction | ✓ | ✓ |
-| SHACL constraints | generally -- | -- | ✓ | ✓ |
-| Differential (pre/post) validation | -- | -- | -- | ✓ |
-| Candidate-level admission | -- | -- | not central | ✓ |
-| Random-distractor control | rare | -- | -- | ✓ (E4) |
-| Oracle-target control | rare | complete/incomplete KG | -- | ✓ (E6) |
-| Grounding attribution | rare | answer-level | KG-level | ✓ (GRR) |
-| KG × retriever × LLM analysis | variable | ✓ | not central | ✓ |
-| Cross-environment (A/B) reproducibility check | rarely reported | not central | not central | ✓ |
+| Complete KG | yes | yes | yes | yes |
+| Deliberate incompleteness | - | yes | yes | yes |
+| Hard-answer evaluation | - | yes | - | yes |
+| Hits@Any / Hits@Hard / HHR | rare | yes | - | yes |
+| Precision / Recall / F1 | variable | yes | - | yes |
+| Rule mining | variable | AMIE3 | yes | yes |
+| Symbolic candidate generation | variable | indirect | yes | yes |
+| Explicit candidate proof | variable | benchmark construction | yes | yes |
+| SHACL constraints | generally, | - | yes | yes |
+| Differential (pre/post) validation | - | - | - | yes |
+| Candidate-level admission | - | - | not central | yes |
+| Random-distractor control | rare | - | - | yes (E4) |
+| Oracle-target control | rare | complete/incomplete KG | - | yes (E6) |
+| Grounding attribution | rare | answer-level | KG-level | yes (GRR) |
+| KG x retriever x LLM analysis | variable | yes | not central | yes |
+| Cross-environment (A/B) reproducibility check | rarely reported | not central | not central | yes |
 
 ### The distinction that matters: reasoning vs.\ evidence admission
 
@@ -301,8 +301,8 @@ constraint-checked evidence candidate.
 > constraint validity and answer utility are distinct properties.
 >
 > The resulting framework treats neuro-symbolic KG-RAG as a staged evidence
-> pipeline -- generation, proof, admission, exposure, and answer
-> attribution -- rather than as a single retrieval-to-generation operation.
+> pipeline, generation, proof, admission, exposure, and answer
+> attribution, rather than as a single retrieval-to-generation operation.
 
 A fully instrumented version of this pipeline would report $N_{pool}$
 (candidates generated), $N_{proven}$ (candidates with a backward-chained
@@ -311,7 +311,7 @@ proof), $N_{admitted}$ (candidates passing $\Delta$SHACL), and $N_{shown}$
 per-question counts. The current codebase already logs all four per
 question: `inferred_count` ($N_{proven}$), `shacl_valid_count`
 ($N_{admitted}$), and `context_count` ($N_{shown}$, computed from the
-actual fused context after truncation, not the pre-truncation pool -- see
+actual fused context after truncation, not the pre-truncation pool, see
 `driver.py`'s `_context_label_counts`); the raw candidate-pool size
 ($N_{pool}$) is likewise available from the checkpointed candidate lists
 before proof-filtering. This decomposition is proposed here as the

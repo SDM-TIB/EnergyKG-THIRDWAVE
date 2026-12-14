@@ -1,0 +1,632 @@
+{
+ "purpose": "provenance evidence for G0-G2; NOT a gate PASS",
+ "tau": 0.4,
+ "kgs": {
+  "DB100K": {
+   "not_established": [
+    "whether this rule set is the CoPCA-authored H of the paper (provenance of the mining run) -- needs the CoPCA output/log, not only a snapshot"
+   ],
+   "graph": {
+    "path": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/DB100K/DB100K.nt",
+    "sha256": "c1fae19c3bf00a79659461c5e0abffd32b21ed32c761d720bfd2e1d4e46930d6",
+    "semantic_facts": 683902,
+    "copies": [
+     {
+      "path": "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/DB100K/DB100K.nt",
+      "sha256": "c1fae19c3bf00a79659461c5e0abffd32b21ed32c761d720bfd2e1d4e46930d6",
+      "identical_to_reference": true
+     }
+    ],
+    "test_heads": 231,
+    "test_heads_in_graph": 231,
+    "role": "COMPLETE graph (contains every test head); G_I = this graph minus the test heads",
+    "G_I_facts": 683671
+   },
+   "questions": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/test_questions.json",
+    "sha256": "fd086551f15ba9a710be82fdb18b9df00260e8736d1f604f5dc3820ba3a57416",
+    "records": 231,
+    "unique_question_ids": 231,
+    "unique_fact_ids": 231,
+    "unique_heads": 231,
+    "duplicated_heads": 0,
+    "topic_in_head_subject": 231,
+    "hard_answer_in_head": 231,
+    "hard_answer_in_gold": 231,
+    "by_question_source": {
+     "llm": 189,
+     "template_fallback": 42
+    },
+    "by_id_prefix": {
+     "DB100K_TEST": 231
+    },
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/DB100K/test_questions.json",
+      "sha256": "52858e1d32efaa8598afd5f52f3365e0f8fc5cfa30d749e02c330c2517d0f0b6",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/DB100K/test_questions.json",
+      "sha256": "9c49b8d05e244b029bc4b110291066e5de9dd2c9fceda6f128db4598e69ceb05",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/DB100K/test_questions.json",
+      "sha256": "fd086551f15ba9a710be82fdb18b9df00260e8736d1f604f5dc3820ba3a57416",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/DB100K/test_questions.json",
+      "sha256": "fd086551f15ba9a710be82fdb18b9df00260e8736d1f604f5dc3820ba3a57416",
+      "identical_to_reference": true
+     }
+    ]
+   },
+   "groundings": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/groundings_E2.json",
+    "sha256": "7576ab2b4e22df740549129f5ce9e69177d55071cb84db5d81ba8b7ac4e53d96",
+    "rows": 18025,
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/DB100K/groundings_E2.json",
+      "sha256": "efc39aaee7337f2b6b7698354f000cec867a2ad1d394c9ccf9f530ef1079487c",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/DB100K/groundings_E2.json",
+      "sha256": "7576ab2b4e22df740549129f5ce9e69177d55071cb84db5d81ba8b7ac4e53d96",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/DB100K/groundings_E2.json",
+      "sha256": "7576ab2b4e22df740549129f5ce9e69177d55071cb84db5d81ba8b7ac4e53d96",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/DB100K/groundings_E2.json",
+      "sha256": "7576ab2b4e22df740549129f5ce9e69177d55071cb84db5d81ba8b7ac4e53d96",
+      "identical_to_reference": true
+     }
+    ],
+    "rows_with_body_fact_in_graph_G": 18025,
+    "rows_whose_body_uses_a_removed_test_head": 0,
+    "rows_with_body_fact_not_in_G_I": 0,
+    "rows_with_head_equal_to_a_test_head": 289,
+    "rows_with_head_already_in_G_I": 6112,
+    "graph_used_for_groundings": "no body uses a removed test head (compatible with G_I and with the complete graph); see recomputation_vs_file for the decisive test",
+    "rule_ids_in_file": 1311,
+    "rule_ids_with_several_texts": 0,
+    "rule_files_matching_the_groundings": [
+     "original_audit",
+     "E8"
+    ]
+   },
+   "rules": {
+    "snapshot": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/rules_copca_source_snapshot.csv",
+     "sha256": "502aec8deb820645da20e5d77f79f80a1ec25c06188e25c5bf84400dc6761ed0",
+     "error": "ValueError: E8 file lacks required columns for ['pv', 'pi']; columns found: ['Body', 'Head', 'Head Coverage', 'Std_Confidence', 'PCA_Confidence', 'Positive Examples', 'Body size', 'PCA Body size', 'Functional_var",
+     "columns": [
+      "Body",
+      "Head",
+      "Head Coverage",
+      "Std_Confidence",
+      "PCA_Confidence",
+      "Positive Examples",
+      "Body size",
+      "PCA Body size",
+      "Functional_variable"
+     ],
+     "lenient_load": true,
+     "rules": 4146,
+     "rules_pca_ge_0.4": 1708
+    },
+    "original_audit": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/rules_copca_original_audit.csv",
+     "sha256": "af193acc8d4a2c60a77939c0716b4f5161714746aece14473a0cf31ab3522199",
+     "error": "ValueError: E8 file lacks required columns for ['body', 'head', 'fun_var', 'pca', 'pv', 'pi']; columns found: ['rule_id', 'source_row', 'pca_confidence', 'std_confidence', 'head_coverage', 'support', 'text', 'bod",
+     "columns": [
+      "rule_id",
+      "source_row",
+      "pca_confidence",
+      "std_confidence",
+      "head_coverage",
+      "support",
+      "text",
+      "body_raw",
+      "head_raw"
+     ],
+     "grounding_rule_text_equal_at_same_rule_id": 1311,
+     "grounding_rule_ids": 1311,
+     "groundings_match_this_file": true
+    },
+    "E8": {
+     "path": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_DB100K.csv",
+     "sha256": "cddfd978066ac24ced24e9e39b02f3321ea78293a200e2ca212d72f04c10eec4",
+     "copies": [],
+     "rules": 4146,
+     "rules_pca_ge_0.4": 1708,
+     "footer_rows_dropped": 0,
+     "grounding_rule_ids": 1311,
+     "grounding_rule_text_equal_at_same_id": 1311,
+     "grounding_rule_ids_absent_from_file": 0,
+     "groundings_match_this_file": true
+    }
+   },
+   "rule_set_comparisons": {
+    "snapshot|E8": {
+     "a": "snapshot",
+     "b": "E8",
+     "all_rules": {
+      "rules_a": 4146,
+      "rules_b": 4146,
+      "common": 4146,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 218,
+      "head_relations_b": 218
+     },
+     "pca_ge_0.4": {
+      "rules_a": 1708,
+      "rules_b": 1708,
+      "common": 1708,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 197,
+      "head_relations_b": 197
+     }
+    }
+   },
+   "recomputation_vs_file": {
+    "rule_file": "E8",
+    "cap_per_rule": 30,
+    "rows_in_file": 18025,
+    "distinct_in_file": 18025,
+    "duplicate_rows_in_file": 0,
+    "complete_graph": {
+     "rows": 18025,
+     "common_with_file": 18025,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 18025
+    },
+    "incomplete_graph_G_I": {
+     "rows": 18025,
+     "common_with_file": 18025,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 18025
+    },
+    "verdict": "file equals both recomputations (the cap never distinguishes the graphs)"
+   }
+  },
+  "YAGO3-10": {
+   "not_established": [
+    "whether this rule set is the CoPCA-authored H of the paper (provenance of the mining run) -- needs the CoPCA output/log, not only a snapshot"
+   ],
+   "graph": {
+    "path": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/YAGO3-10/YAGO3-10.nt",
+    "sha256": "4f8aceeca47d16e1bf67c42bbe7184b12a57f2e67eed83c31f7c256a28dedf46",
+    "semantic_facts": 1088920,
+    "copies": [
+     {
+      "path": "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/YAGO3-10/YAGO3-10.nt",
+      "sha256": "4f8aceeca47d16e1bf67c42bbe7184b12a57f2e67eed83c31f7c256a28dedf46",
+      "identical_to_reference": true
+     }
+    ],
+    "test_heads": 100,
+    "test_heads_in_graph": 100,
+    "role": "COMPLETE graph (contains every test head); G_I = this graph minus the test heads",
+    "G_I_facts": 1088820
+   },
+   "questions": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/test_questions.json",
+    "sha256": "cc6f988629fc624d5d5ddb91968513e621eb7056ed426e6905595f0c8b55fc58",
+    "records": 100,
+    "unique_question_ids": 100,
+    "unique_fact_ids": 100,
+    "unique_heads": 100,
+    "duplicated_heads": 0,
+    "topic_in_head_subject": 100,
+    "hard_answer_in_head": 100,
+    "hard_answer_in_gold": 100,
+    "by_question_source": {
+     "llm": 66,
+     "template_fallback": 34
+    },
+    "by_id_prefix": {
+     "YAGO3-10_TEST": 100
+    },
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/YAGO3-10/test_questions.json",
+      "sha256": "d570cd59a0b0e82c0708ebf9ac4c2bea1dc493949cb5d5b9956da1017d0c506e",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/YAGO3-10/test_questions.json",
+      "sha256": "b36a544208f59c2865dae2e8cec62b73a42e74a5f192e32ec633a136b7307e8b",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/YAGO3-10/test_questions.json",
+      "sha256": "cc6f988629fc624d5d5ddb91968513e621eb7056ed426e6905595f0c8b55fc58",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/YAGO3-10/test_questions.json",
+      "sha256": "cc6f988629fc624d5d5ddb91968513e621eb7056ed426e6905595f0c8b55fc58",
+      "identical_to_reference": true
+     }
+    ]
+   },
+   "groundings": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/groundings_E2.json",
+    "sha256": "dac2f4bbaeebbe31eb8aa114850ec8ffce5e315315a04e0dc80997e8fd3757c7",
+    "rows": 944,
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/YAGO3-10/groundings_E2.json",
+      "sha256": "bdeaab576f1db68d798699b741b44c84e550447bba9b072d173cb7d4d10f079d",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/YAGO3-10/groundings_E2.json",
+      "sha256": "dac2f4bbaeebbe31eb8aa114850ec8ffce5e315315a04e0dc80997e8fd3757c7",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/YAGO3-10/groundings_E2.json",
+      "sha256": "dac2f4bbaeebbe31eb8aa114850ec8ffce5e315315a04e0dc80997e8fd3757c7",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/YAGO3-10/groundings_E2.json",
+      "sha256": "dac2f4bbaeebbe31eb8aa114850ec8ffce5e315315a04e0dc80997e8fd3757c7",
+      "identical_to_reference": true
+     }
+    ],
+    "rows_with_body_fact_in_graph_G": 944,
+    "rows_whose_body_uses_a_removed_test_head": 0,
+    "rows_with_body_fact_not_in_G_I": 0,
+    "rows_with_head_equal_to_a_test_head": 122,
+    "rows_with_head_already_in_G_I": 256,
+    "graph_used_for_groundings": "no body uses a removed test head (compatible with G_I and with the complete graph); see recomputation_vs_file for the decisive test",
+    "rule_ids_in_file": 48,
+    "rule_ids_with_several_texts": 0,
+    "rule_files_matching_the_groundings": [
+     "original_audit",
+     "E8"
+    ]
+   },
+   "rules": {
+    "snapshot": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/rules_copca_source_snapshot.csv",
+     "sha256": "5de043e77e50d64cdd9030e791c10eb57b421b68146283c75b7f3523f54d6377",
+     "error": "ValueError: E8 file lacks required columns for ['pv', 'pi']; columns found: ['Body', 'Head', 'Head Coverage', 'Standard_Confidence', 'Pca_Confidence', 'Support', 'Body_Size', 'Pca_Body_Size', 'Functional_variable",
+     "columns": [
+      "Body",
+      "Head",
+      "Head Coverage",
+      "Standard_Confidence",
+      "Pca_Confidence",
+      "Support",
+      "Body_Size",
+      "Pca_Body_Size",
+      "Functional_variable"
+     ],
+     "lenient_load": true,
+     "rules": 236,
+     "rules_pca_ge_0.4": 54
+    },
+    "original_audit": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/rules_copca_original_audit.csv",
+     "sha256": "5ae5f849d4c38904a87bb84e2dd2dc0cfdd4c519cfcf038bbcd527c6458534a4",
+     "error": "ValueError: E8 file lacks required columns for ['body', 'head', 'fun_var', 'pca', 'pv', 'pi']; columns found: ['rule_id', 'source_row', 'pca_confidence', 'std_confidence', 'head_coverage', 'support', 'text', 'bod",
+     "columns": [
+      "rule_id",
+      "source_row",
+      "pca_confidence",
+      "std_confidence",
+      "head_coverage",
+      "support",
+      "text",
+      "body_raw",
+      "head_raw"
+     ],
+     "grounding_rule_text_equal_at_same_rule_id": 48,
+     "grounding_rule_ids": 48,
+     "groundings_match_this_file": true
+    },
+    "E8": {
+     "path": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_YAGO3-10.csv",
+     "sha256": "51fbba7608fba7355abdbdab5cc648b4b646d07332cd8b046d4bbce841b8aa52",
+     "copies": [],
+     "rules": 236,
+     "rules_pca_ge_0.4": 54,
+     "footer_rows_dropped": 3,
+     "grounding_rule_ids": 48,
+     "grounding_rule_text_equal_at_same_id": 48,
+     "grounding_rule_ids_absent_from_file": 0,
+     "groundings_match_this_file": true
+    }
+   },
+   "rule_set_comparisons": {
+    "snapshot|E8": {
+     "a": "snapshot",
+     "b": "E8",
+     "all_rules": {
+      "rules_a": 236,
+      "rules_b": 236,
+      "common": 236,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 32,
+      "head_relations_b": 32
+     },
+     "pca_ge_0.4": {
+      "rules_a": 54,
+      "rules_b": 54,
+      "common": 54,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 17,
+      "head_relations_b": 17
+     }
+    }
+   },
+   "recomputation_vs_file": {
+    "rule_file": "E8",
+    "cap_per_rule": 30,
+    "rows_in_file": 944,
+    "distinct_in_file": 944,
+    "duplicate_rows_in_file": 0,
+    "complete_graph": {
+     "rows": 944,
+     "common_with_file": 944,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 944
+    },
+    "incomplete_graph_G_I": {
+     "rows": 944,
+     "common_with_file": 944,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 944
+    },
+    "verdict": "file equals both recomputations (the cap never distinguishes the graphs)"
+   }
+  },
+  "FrenchRoyalty": {
+   "not_established": [
+    "whether this rule set is the CoPCA-authored H of the paper (provenance of the mining run) -- needs the CoPCA output/log, not only a snapshot"
+   ],
+   "graph": {
+    "path": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/FrenchRoyalty/french_royalty.nt",
+    "sha256": "12a3f2df8f2c9e4948b296fc61df4d4f507f7e68735a596f376ee873bdd02663",
+    "semantic_facts": 8420,
+    "copies": [
+     {
+      "path": "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/FrenchRoyalty/french_royalty.nt",
+      "sha256": "12a3f2df8f2c9e4948b296fc61df4d4f507f7e68735a596f376ee873bdd02663",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/data/CoPCA-main/KG/FrenchRoyalty/french_royalty.nt",
+      "sha256": "12a3f2df8f2c9e4948b296fc61df4d4f507f7e68735a596f376ee873bdd02663",
+      "identical_to_reference": true
+     }
+    ],
+    "test_heads": 100,
+    "test_heads_in_graph": 100,
+    "role": "COMPLETE graph (contains every test head); G_I = this graph minus the test heads",
+    "G_I_facts": 8320
+   },
+   "questions": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/test_questions.json",
+    "sha256": "108c6d1c21943a55f2eb240208aff3b29f6f8b1451794ea22b7b963a8be52bf3",
+    "records": 100,
+    "unique_question_ids": 100,
+    "unique_fact_ids": 100,
+    "unique_heads": 100,
+    "duplicated_heads": 0,
+    "topic_in_head_subject": 100,
+    "hard_answer_in_head": 100,
+    "hard_answer_in_gold": 100,
+    "by_question_source": {
+     "template_fallback": 48,
+     "llm": 52
+    },
+    "by_id_prefix": {
+     "FrenchRoyalty_TEST": 100
+    },
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/FrenchRoyalty/test_questions.json",
+      "sha256": "2e214f44d599fef161d4afecb1b85e4bd5fcd17248076f5ad0a616c36cefcc56",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/FrenchRoyalty/test_questions.json",
+      "sha256": "21b8fb95e061f3e0302dfb439866ae974e94b9bfa30784974b2f634bc4aa93c6",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/FrenchRoyalty/test_questions.json",
+      "sha256": "108c6d1c21943a55f2eb240208aff3b29f6f8b1451794ea22b7b963a8be52bf3",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/FrenchRoyalty/test_questions.json",
+      "sha256": "108c6d1c21943a55f2eb240208aff3b29f6f8b1451794ea22b7b963a8be52bf3",
+      "identical_to_reference": true
+     }
+    ]
+   },
+   "groundings": {
+    "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+    "sha256": "14d9e2e73f91c84ee7bd84d1a4c8f2c8342e2cfaa52c4d2e2ce9a39f0c8c2008",
+    "rows": 2811,
+    "copies": [
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+      "sha256": "5c32dad3d9c08953399e3f4fe519e528ac99005988f35f9b072179776c711d31",
+      "identical_to_reference": false
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+      "sha256": "14d9e2e73f91c84ee7bd84d1a4c8f2c8342e2cfaa52c4d2e2ce9a39f0c8c2008",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+      "sha256": "14d9e2e73f91c84ee7bd84d1a4c8f2c8342e2cfaa52c4d2e2ce9a39f0c8c2008",
+      "identical_to_reference": true
+     },
+     {
+      "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+      "sha256": "14d9e2e73f91c84ee7bd84d1a4c8f2c8342e2cfaa52c4d2e2ce9a39f0c8c2008",
+      "identical_to_reference": true
+     }
+    ],
+    "rows_with_body_fact_in_graph_G": 2811,
+    "rows_whose_body_uses_a_removed_test_head": 0,
+    "rows_with_body_fact_not_in_G_I": 0,
+    "rows_with_head_equal_to_a_test_head": 175,
+    "rows_with_head_already_in_G_I": 860,
+    "graph_used_for_groundings": "no body uses a removed test head (compatible with G_I and with the complete graph); see recomputation_vs_file for the decisive test",
+    "rule_ids_in_file": 187,
+    "rule_ids_with_several_texts": 0,
+    "rule_files_matching_the_groundings": [
+     "original_audit",
+     "E8"
+    ]
+   },
+   "rules": {
+    "snapshot": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/rules_copca_source_snapshot.csv",
+     "sha256": "a0e66b30a7cfe3391510252147c9df257cf65579340ded8a526e90f13e02c14f",
+     "error": "ValueError: E8 file lacks required columns for ['pv', 'pi']; columns found: ['Body', 'Head', 'Head Coverage', 'Std_Confidence', 'PCA_Confidence', 'Positive Examples', 'Body size', 'PCA Body size', 'Functional_var",
+     "columns": [
+      "Body",
+      "Head",
+      "Head Coverage",
+      "Std_Confidence",
+      "PCA_Confidence",
+      "Positive Examples",
+      "Body size",
+      "PCA Body size",
+      "Functional_variable"
+     ],
+     "lenient_load": true,
+     "rules": 312,
+     "rules_pca_ge_0.4": 208
+    },
+    "original_audit": {
+     "path": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/rules_copca_original_audit.csv",
+     "sha256": "ead624cdd5b5d6901c1d437965df5e4af26c28f4c01c0adb0c403c9543e9a921",
+     "error": "ValueError: E8 file lacks required columns for ['body', 'head', 'fun_var', 'pca', 'pv', 'pi']; columns found: ['rule_id', 'source_row', 'pca_confidence', 'std_confidence', 'head_coverage', 'support', 'text', 'bod",
+     "columns": [
+      "rule_id",
+      "source_row",
+      "pca_confidence",
+      "std_confidence",
+      "head_coverage",
+      "support",
+      "text",
+      "body_raw",
+      "head_raw"
+     ],
+     "grounding_rule_text_equal_at_same_rule_id": 187,
+     "grounding_rule_ids": 187,
+     "groundings_match_this_file": true
+    },
+    "E8": {
+     "path": "/home/admhamza/EnergyKG-THIRDWAVE/tools/E8_CSV/E8_PCA_valid_invalid_FrenchRoyalty.csv",
+     "sha256": "fb1a4544baeb136545256d14f6917d22c93c6b3df9e225e59e34d18d3ff1ca86",
+     "copies": [],
+     "rules": 312,
+     "rules_pca_ge_0.4": 208,
+     "footer_rows_dropped": 0,
+     "grounding_rule_ids": 187,
+     "grounding_rule_text_equal_at_same_id": 187,
+     "grounding_rule_ids_absent_from_file": 0,
+     "groundings_match_this_file": true
+    }
+   },
+   "rule_set_comparisons": {
+    "snapshot|E8": {
+     "a": "snapshot",
+     "b": "E8",
+     "all_rules": {
+      "rules_a": 312,
+      "rules_b": 312,
+      "common": 312,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 11,
+      "head_relations_b": 11
+     },
+     "pca_ge_0.4": {
+      "rules_a": 208,
+      "rules_b": 208,
+      "common": 208,
+      "only_a": 0,
+      "only_b": 0,
+      "jaccard": 1.0,
+      "mean_abs_pca_difference_on_common": 0.0,
+      "head_relations_a": 11,
+      "head_relations_b": 11
+     }
+    }
+   },
+   "recomputation_vs_file": {
+    "rule_file": "E8",
+    "cap_per_rule": 30,
+    "rows_in_file": 2811,
+    "distinct_in_file": 2811,
+    "duplicate_rows_in_file": 0,
+    "complete_graph": {
+     "rows": 2811,
+     "common_with_file": 2811,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 2811
+    },
+    "incomplete_graph_G_I": {
+     "rows": 2811,
+     "common_with_file": 2811,
+     "only_in_file": 0,
+     "only_in_recomputation": 0,
+     "identical_to_file": true,
+     "identical_with_multiplicities": true,
+     "rows_incl_duplicates": 2811
+    },
+    "verdict": "file equals both recomputations (the cap never distinguishes the graphs)"
+   }
+  }
+ }
+}

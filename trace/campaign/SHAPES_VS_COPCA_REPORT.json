@@ -1,0 +1,136 @@
+{
+ "official_repo": "https://github.com/SDM-TIB/CoPCA",
+ "official_commit": "9626048ed92c8b01df272b6c7c8c04c3209889e1",
+ "graphs": {
+  "FrenchRoyalty": {
+   "official_path": "repo/Constraints/FrenchRoyalty/FrenchRoyalty.ttl",
+   "local_path": "/tmp/claude-0/-home-claude/23faa7d3-dc66-5167-b51d-6246d9315f65/scratchpad/rec/copca_ttl_recovery_20261011/archive_snapshots/EnergyKG-THIRDWAVE_v20_audit_fixed/data/Constraints/FrenchRoyalty/FrenchRoyalty.ttl",
+   "sha256_official": "7dfc3845f49a451f665c422fb8816bfbf53bf10afbeaf84f407496617d94da70",
+   "sha256_local": "551ebcbbf00d0f53613ebcdecbb6e2d8ff1db1aace072f7b3bb17eea8883dd67",
+   "byte_identical": false,
+   "rdf_isomorphic_raw": false,
+   "rdf_isomorphic_after_newline_normalisation": false,
+   "n_shapes_official": 1,
+   "n_shapes_local": 1,
+   "shapes": {
+    "FatherWithChildConstraint": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    }
+   },
+   "semantically_equivalent_where_and_targets": true
+  },
+  "YAGO3-10": {
+   "official_path": "repo/Constraints/YAGO3-10/YAGO3-10.ttl",
+   "local_path": "/tmp/claude-0/-home-claude/23faa7d3-dc66-5167-b51d-6246d9315f65/scratchpad/rec/copca_ttl_recovery_20261011/archive_snapshots/EnergyKG-THIRDWAVE_v20_audit_fixed/data/Constraints/YAGO3-10/YAGO3-10.ttl",
+   "sha256_official": "6155365bfdb53595516aaa1af65f64f48699a25cba452aa978a55f1e145e2a2f",
+   "sha256_local": "8bd8dd424b39a5326912fe559a3c0d212f76d94d84e9cfd60446305f57a7313a",
+   "byte_identical": false,
+   "rdf_isomorphic_raw": false,
+   "rdf_isomorphic_after_newline_normalisation": false,
+   "n_shapes_official": 4,
+   "n_shapes_local": 4,
+   "shapes": {
+    "AthleteCountryShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "BirthplaceCitizenshipShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "PlayerShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "PoliticalCitizenshipShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    }
+   },
+   "semantically_equivalent_where_and_targets": true
+  },
+  "DB100K": {
+   "official_path": "repo/Constraints/DB100K/db100k.ttl",
+   "local_path": "/tmp/claude-0/-home-claude/23faa7d3-dc66-5167-b51d-6246d9315f65/scratchpad/rec/copca_ttl_recovery_20261011/archive_snapshots/EnergyKG-THIRDWAVE_v20_audit_fixed/data/Constraints/DB100K/db100k.ttl",
+   "sha256_official": "86a880a9e22216d308cc532047e14cc44a87f1880077bdf2b3b8f12b39513661",
+   "sha256_local": "b77f7e958abe97227c512390888a11ca93d9e0ad0357f9a838141944feff96dc",
+   "byte_identical": false,
+   "rdf_isomorphic_raw": false,
+   "rdf_isomorphic_after_newline_normalisation": false,
+   "n_shapes_official": 6,
+   "n_shapes_local": 6,
+   "shapes": {
+    "BirthPlaceCountryShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "LanguageRegionShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "LocationTimeZoneShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "MusicGenreShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "MusicianBandShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    },
+    "TeamLeagueShape": {
+     "in_official": true,
+     "in_local": true,
+     "where_identical": true,
+     "target_and_other_identical": true,
+     "projection_official": "SELECT ($this AS ?this)",
+     "projection_local": "SELECT $this"
+    }
+   },
+   "semantically_equivalent_where_and_targets": true
+  }
+ }
+}

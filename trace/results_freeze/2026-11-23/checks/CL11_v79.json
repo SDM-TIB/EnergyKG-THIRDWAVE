@@ -1,0 +1,83 @@
+{
+ "FrenchRoyalty": {
+  "questions": 1131,
+  "arms": [
+   "G0",
+   "G1",
+   "G1v24",
+   "N1",
+   "N1v24",
+   "O",
+   "PL",
+   "PS",
+   "SA",
+   "SP"
+  ],
+  "G0": {
+   "hits_total": 628,
+   "reponse_absente": 224,
+   "hits_si_absente": 0,
+   "hit_rate": 0.555
+  },
+  "G1": {
+   "hits_total": 194,
+   "reponse_absente": 613,
+   "hits_si_absente": 0,
+   "hit_rate": 0.172
+  }
+ },
+ "YAGO3-10": {
+  "questions": 560,
+  "arms": [
+   "G0",
+   "G1",
+   "G1v24",
+   "N1",
+   "N1v24",
+   "O",
+   "PL",
+   "PS",
+   "SA",
+   "SP"
+  ],
+  "G0": {
+   "hits_total": 292,
+   "reponse_absente": 154,
+   "hits_si_absente": 0,
+   "hit_rate": 0.521
+  },
+  "G1": {
+   "hits_total": 67,
+   "reponse_absente": 356,
+   "hits_si_absente": 0,
+   "hit_rate": 0.12
+  }
+ },
+ "DB100K": {
+  "questions": 2100,
+  "arms": [
+   "G0",
+   "G1",
+   "G1v24",
+   "N1",
+   "N1v24",
+   "O",
+   "PL",
+   "PS",
+   "SA",
+   "SP"
+  ],
+  "G0": {
+   "hits_total": 921,
+   "reponse_absente": 686,
+   "hits_si_absente": 0,
+   "hit_rate": 0.439
+  },
+  "G1": {
+   "hits_total": 134,
+   "reponse_absente": 1492,
+   "hits_si_absente": 0,
+   "hit_rate": 0.064
+  }
+ }
+}

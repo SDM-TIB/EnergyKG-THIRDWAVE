@@ -87,7 +87,7 @@ not yet been compiled into a single table.
 See `docs/KNOWN_LIMITATIONS.md` for the full, itemized list. In brief: this
 document does not claim SHACL universally improves accuracy, that E7 is
 better than E2, that the label-effect hypothesis is proven, or that
-GRR = 0 on YAGO3-10 means the pipeline has no value there -- it means the
+GRR = 0 on YAGO3-10 means the pipeline has no value there, it means the
 correct answers measured on that KG are not attributable to supplied
 evidence, which is a scope limitation of that KG's symbolic coverage, not
 a general verdict on the method.

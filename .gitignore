@@ -34,3 +34,6 @@ campaigns/
 
 # Figures rebuilt from the result tables (not versioned)
 preliminary/figures/*.png
+
+# Figures written by scripts/make_figures.sh (rebuilt, not versioned)
+plots/

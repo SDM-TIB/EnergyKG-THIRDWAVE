@@ -1,0 +1,11 @@
+{
+ "note": "Instantiates protocol sections 3, 13.3, 15.2 and 17.2 (text written before the campaign). No answer of the campaign was inspected when this file was written. Frozen by adding it to the final SHA256SUMS BEFORE running score_campaign.py.",
+ "metric": "Hits@Hard (v24 norm/parse), vis m, paired per question, A minus B",
+ "family": ["FrenchRoyalty:SA-N1", "YAGO3-10:SA-N1", "DB100K:SA-N1", "FrenchRoyalty:SA-SP"],
+ "population": {
+  "SA-N1": "questions whose SA prompt differs from the N1 prompt (exposed to at least one status line); all-question version = secondary",
+  "SA-SP": "questions whose SA prompt differs from the SP prompt (a status differs between SA and SP), FrenchRoyalty only (semantic stratum, 13.2/13.3)"
+ },
+ "descriptive_not_in_family": ["YAGO3-10:SA-SP", "DB100K:SA-SP", "N1-G1 (all KGs)", "N1-PL", "N1-PS", "SA-PL, SA-PS (placebo coverage only)", "vis v arms", "every all-question version"],
+ "min_n_for_classification": 20
+}

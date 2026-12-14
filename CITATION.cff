@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or these experiments, please cite them as below."
+title: "TRACE: Tracing Rule-based And Constraint-annotated Evidence in Graph-based RAG under Controlled Knowledge Incompleteness (code and experiments)"
+type: software
+authors:
+  - family-names: Hamza
+    given-names: Adamou
+    email: admhamza@gmail.com
+    affiliation: "University of Yaoundé I"
+repository-code: "https://github.com/SDM-TIB/EnergyKG-THIRDWAVE/tree/trace"
+license: MIT  # code and documentation of the repository; data keep their own licences
+version: "1.0.0"
+keywords:
+  - knowledge graphs
+  - retrieval-augmented generation
+  - SHACL
+  - rule mining
+  - benchmark

@@ -1,0 +1,1049 @@
+{
+ "versions": {
+  "pyshacl": "0.40.1",
+  "rdflib": "7.6.0"
+ },
+ "kgs": {
+  "FrenchRoyalty": {
+   "sha256": {
+    "official": "7dfc3845f49a451f665c422fb8816bfbf53bf10afbeaf84f407496617d94da70",
+    "local": "551ebcbbf00d0f53613ebcdecbb6e2d8ff1db1aace072f7b3bb17eea8883dd67"
+   },
+   "shapes": {
+    "FatherWithChildConstraint": [
+     {
+      "case": "pos",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_no_spouse",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_other_spouse",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ]
+   }
+  },
+  "YAGO3-10": {
+   "sha256": {
+    "official": "6155365bfdb53595516aaa1af65f64f48699a25cba452aa978a55f1e145e2a2f",
+    "local": "8bd8dd424b39a5326912fe559a3c0d212f76d94d84e9cfd60446305f57a7313a"
+   },
+   "shapes": {
+    "AthleteCountryShape": [
+     {
+      "case": "pos",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_not_citizen",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_other_country",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "BirthplaceCitizenshipShape": [
+     {
+      "case": "pos",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_not_citizen",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_other_country",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "PlayerShape": [
+     {
+      "case": "pos",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_not_affiliated",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_other_team",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "PoliticalCitizenshipShape": [
+     {
+      "case": "pos",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_not_citizen",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_other_country",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ]
+   }
+  },
+  "DB100K": {
+   "sha256": {
+    "official": "86a880a9e22216d308cc532047e14cc44a87f1880077bdf2b3b8f12b39513661",
+    "local": "b77f7e958abe97227c512390888a11ca93d9e0ad0357f9a838141944feff96dc"
+   },
+   "shapes": {
+    "BirthPlaceCountryShape": [
+     {
+      "case": "pos_no_nationality",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_nationality",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "LanguageRegionShape": [
+     {
+      "case": "pos_no_reciprocal",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_reciprocal",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "LocationTimeZoneShape": [
+     {
+      "case": "own_country_shares_tz",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "K",
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "other_node_has_country_K_x_has_none",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [
+         "K",
+         "x"
+        ],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "no_country_at_all",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "MusicGenreShape": [
+     {
+      "case": "pos_band_lacks_genre",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_band_has_genre",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "MusicianBandShape": [
+     {
+      "case": "pos_no_reciprocal",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_reciprocal",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ],
+    "TeamLeagueShape": [
+     {
+      "case": "pos_no_reciprocal",
+      "expected_intended_reading": [
+       "x"
+      ],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": "ERROR:KeyError:'this'",
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [
+         "x"
+        ],
+        "E2_ShapeAuditor": [
+         "x"
+        ],
+        "E2_ShapeAuditor_free_this": [
+         "x"
+        ],
+        "E3_pySHACL": [
+         "x"
+        ]
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": false,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     },
+     {
+      "case": "neg_reciprocal",
+      "expected_intended_reading": [],
+      "observed": {
+       "official": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": "REJECTED:Cannot use AS to re-bind potentially pre-bound variables such as this"
+       },
+       "local": {
+        "E1_rdflib_sparql": [],
+        "E2_ShapeAuditor": [],
+        "E2_ShapeAuditor_free_this": [],
+        "E3_pySHACL": []
+       }
+      },
+      "official_equals_local_per_engine": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E2_ShapeAuditor_free_this": true,
+       "E3_pySHACL": false
+      },
+      "local_matches_expected": {
+       "E1_rdflib_sparql": true,
+       "E2_ShapeAuditor": true,
+       "E3_pySHACL": true
+      }
+     }
+    ]
+   }
+  }
+ },
+ "summary": {
+  "engine_comparisons": {
+   "E1_rdflib_sparql": {
+    "cases": 28,
+    "official_equals_local": 28,
+    "official_errors_or_rejected": 0
+   },
+   "E2_ShapeAuditor": {
+    "cases": 28,
+    "official_equals_local": 28,
+    "official_errors_or_rejected": 0
+   },
+   "E2_ShapeAuditor_free_this": {
+    "cases": 28,
+    "official_equals_local": 15,
+    "official_errors_or_rejected": 13
+   },
+   "E3_pySHACL": {
+    "cases": 28,
+    "official_equals_local": 0,
+    "official_errors_or_rejected": 28
+   }
+  },
+  "findings": []
+ }
+}

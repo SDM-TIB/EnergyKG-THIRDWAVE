@@ -84,7 +84,7 @@ computed (see `README.md` for the full CLI reference).
    a genuine result).
 3. Confirm candidate-pool counts (`ns_candidates_total`,
    `shacl_valid`/`shacl_invalid`) match the expected, previously-verified
-   values for that KG if comparing against a prior campaign -- a mismatch
+   values for that KG if comparing against a prior campaign, a mismatch
    indicates a different code version, rule set, or benchmark fingerprint,
    not a directly comparable result (see `docs/KNOWN_LIMITATIONS.md`
    item 12 for a concrete instance of this check).

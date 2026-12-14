@@ -1,0 +1,85 @@
+{
+ "tau": 0.4,
+ "note": "paths from the 2026-10-11 inventory; add an 'E8' entry under rules (the E8 CSV used by run_m3.sh as H) before running",
+ "kgs": {
+  "DB100K": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/DB100K/DB100K.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/test_questions.json",
+   "groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/groundings_E2.json",
+   "rules": {
+    "snapshot": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/rules_copca_source_snapshot.csv",
+    "original_audit": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/DB100K/rules_copca_original_audit.csv"
+   },
+   "copies": {
+    "graph": [
+     "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/DB100K/DB100K.nt"
+    ],
+    "questions": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/DB100K/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/DB100K/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/DB100K/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/DB100K/test_questions.json"
+    ],
+    "groundings": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/DB100K/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/DB100K/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/DB100K/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/DB100K/groundings_E2.json"
+    ]
+   }
+  },
+  "YAGO3-10": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/YAGO3-10/YAGO3-10.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/test_questions.json",
+   "groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/groundings_E2.json",
+   "rules": {
+    "snapshot": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/rules_copca_source_snapshot.csv",
+    "original_audit": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/YAGO3-10/rules_copca_original_audit.csv"
+   },
+   "copies": {
+    "graph": [
+     "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/YAGO3-10/YAGO3-10.nt"
+    ],
+    "questions": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/YAGO3-10/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/YAGO3-10/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/YAGO3-10/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/YAGO3-10/test_questions.json"
+    ],
+    "groundings": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/YAGO3-10/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/YAGO3-10/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/YAGO3-10/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/YAGO3-10/groundings_E2.json"
+    ]
+   }
+  },
+  "FrenchRoyalty": {
+   "graph": "/home/admhamza/EnergyKG-THIRDWAVE/data/KG/FrenchRoyalty/french_royalty.nt",
+   "questions": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/test_questions.json",
+   "groundings": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+   "rules": {
+    "snapshot": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/rules_copca_source_snapshot.csv",
+    "original_audit": "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20_natural/run_state/artifacts/FrenchRoyalty/rules_copca_original_audit.csv"
+   },
+   "copies": {
+    "graph": [
+     "/home/admhamza/EnergyKG-THIRDWAVE0/data/KG/FrenchRoyalty/french_royalty.nt",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/data/CoPCA-main/KG/FrenchRoyalty/french_royalty.nt"
+    ],
+    "questions": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/FrenchRoyalty/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/FrenchRoyalty/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/FrenchRoyalty/test_questions.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/FrenchRoyalty/test_questions.json"
+    ],
+    "groundings": [
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/smoke_v2/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v19-smoke-10q/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/campaigns/v20-smoke-10q/run_state/artifacts/FrenchRoyalty/groundings_E2.json",
+     "/home/admhamza/CoPCA_BRINK_GraphRAG/run_state/artifacts/FrenchRoyalty/groundings_E2.json"
+    ]
+   }
+  }
+ }
+}
