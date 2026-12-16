@@ -2,7 +2,7 @@
 
 TRACE removes facts from a reference graph in a controlled way, proposes rule-derived candidate facts, labels each candidate with the result of an incremental SHACL check, and follows every question through four stages: is the answer still in the graph, is it in the bounded context, is it derived by a rule, and does the reader return it.
 
-Archives too large for Git (prompts, answers, scores, analyses, logs) are deposited on Figshare; the DOI will be added here once the item is published. [`ARTIFACT_INVENTORY.csv`](ARTIFACT_INVENTORY.csv) lists them with their SHA-256.
+Archives too large for Git (prompts, answers, scores, analyses, logs) are deposited on Figshare: [10.6084/m9.figshare.35342074](https://doi.org/10.6084/m9.figshare.35342074). [`ARTIFACT_INVENTORY.csv`](ARTIFACT_INVENTORY.csv) lists them with their SHA-256.
 
 ## Two studies
 
@@ -41,6 +41,6 @@ bash scripts/make_figures.sh            # plots of the preliminary study; distra
 
 ## Licence and citation
 
-MIT ([`LICENSE`](LICENSE)) for the code and documentation of this repository. Graphs, rules and shapes keep the terms of their original distributions ([`data/LICENSES.md`](data/LICENSES.md)); derived prompts, answers and scores follow the licence of the Figshare item. Model weights are not redistributed. Citation: [`CITATION.cff`](CITATION.cff).
+MIT ([`LICENSE`](LICENSE)) for the code and documentation of this repository. Graphs, rules and shapes keep the terms of their original distributions ([`data/LICENSES.md`](data/LICENSES.md)); the Figshare item is under CC BY 4.0 for the files produced by the author, while third-party inputs and the facts they contribute keep their own licences. Model weights are not redistributed. Citation: [`CITATION.cff`](CITATION.cff).
 
 Work carried out within the THIRDWAVE project (Horizon Europe, Marie Sklodowska-Curie Actions, grant agreement 101236394), TIB and L3S Research Center, Hannover, and University of Yaounde I.

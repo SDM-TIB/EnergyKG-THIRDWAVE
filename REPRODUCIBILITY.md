@@ -7,7 +7,7 @@ The material has two parts: this branch (code, protocols, freeze documents, smal
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r trace/requirements.txt matplotlib
-# download the Figshare item and unpack it into PACKAGE/ (folders freeze_v1.5/ and post_freeze/)
+# download the Figshare item https://doi.org/10.6084/m9.figshare.35342074 and unpack it into PACKAGE/ (folders freeze_v1.5/ and post_freeze/)
 ```
 
 ## Level 1: check (no GPU, minutes)

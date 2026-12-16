@@ -10,6 +10,11 @@ authors:
 repository-code: "https://github.com/SDM-TIB/EnergyKG-THIRDWAVE/tree/trace"
 license: MIT  # code and documentation of the repository; data keep their own licences
 version: "1.0.0"
+date-released: "2026-12-16"
+identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35342074"
+    description: "Figshare item with the experiment archives"
 keywords:
   - knowledge graphs
   - retrieval-augmented generation

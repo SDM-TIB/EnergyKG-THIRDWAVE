@@ -27,4 +27,5 @@ The CoPCA licence text, with its copyright notice, is in [`LICENSE-CoPCA.txt`](L
 - Files from CoPCA, SPaRKLE and VANILLA: redistribution allowed under MIT, with the copyright notice and licence text (`LICENSE-CoPCA.txt`).
 - YAGO3-10: attribution to the YAGO team (CC BY 3.0).
 - DB100K and files derived from it: attribution and share-alike (CC BY-SA 3.0, which allows a later version of the same licence).
-- Prompts, answers and scores built from the three graphs contain facts of these graphs; a licence chosen for them must be compatible with CC BY-SA for the DB100K part.
+- Prompts, answers and scores built from the three graphs contain facts of these graphs, so the DB100K part stays subject to CC BY-SA 3.0 and GFDL.
+- The Figshare item ([10.6084/m9.figshare.35342074](https://doi.org/10.6084/m9.figshare.35342074)) is published under CC BY 4.0, the closest licence offered by figshare.com, for the files produced by the author; its description states that third-party inputs and the facts they contribute keep the licences above.

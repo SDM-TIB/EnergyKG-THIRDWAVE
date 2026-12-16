@@ -1,18 +1,18 @@
 # Figshare item
 
-Metadata to enter on the Figshare item. The values in angle brackets are filled when the item is created.
+Metadata of the item published on 16 December 2026: [10.6084/m9.figshare.35342074](https://doi.org/10.6084/m9.figshare.35342074).
 
 | Field | Value |
 |---|---|
 | Title | TRACE: Tracing Rule-based And Constraint-annotated Evidence in Graph-based RAG under Controlled Knowledge Incompleteness (experiment archives) |
 | Item type | Dataset |
 | Authors | Adamou Hamza (University of Yaoundé I) |
-| Categories | the closest entries of the Figshare list, for example knowledge representation, databases, natural language processing |
+| Categories | Knowledge representation and reasoning |
 | Keywords | knowledge graphs; retrieval-augmented generation; SHACL; rule mining; benchmark; reproducibility |
-| Description | Archives of the TRACE experiments: the signed results freeze of 23 November 2026 (67 files: protocols, inputs, prompts, answers, scores, descriptive and exploratory analyses, recomputations), the second campaign with RELFIRST and PPR, the DB100K completion of the differential validation, and the closure package v1.6 (claim matrix of 123 statements). Code, documentation and verification scripts: https://github.com/SDM-TIB/EnergyKG-THIRDWAVE/tree/trace. Every file is listed with its SHA-256 in ARTIFACT_INVENTORY.csv of that branch. The input graphs, rules and shapes come from CoPCA, SPaRKLE and VANILLA (MIT, Scientific Data Management group, TIB); YAGO3-10 derives from YAGO3 (CC BY 3.0, YAGO team, Max Planck Institute for Informatics); DB100K derives from DBpedia (CC BY-SA 3.0 and GFDL); see LICENSES.md. |
+| Description | Archives of the TRACE experiments: the signed results freeze of 23 November 2026 (67 files: protocols, inputs, prompts, answers, scores, descriptive and exploratory analyses, recomputations), the second campaign with RELFIRST and PPR, the DB100K completion of the differential validation, and the closure package v1.6 (claim matrix of 123 statements). Code, documentation and verification scripts: https://github.com/SDM-TIB/EnergyKG-THIRDWAVE/tree/trace. Every file is listed with its SHA-256 in ARTIFACT_INVENTORY.csv of that branch. The input graphs, rules and shapes come from CoPCA, SPaRKLE and VANILLA (MIT, Scientific Data Management group, TIB); YAGO3-10 derives from YAGO3 (CC BY 3.0, YAGO team, Max Planck Institute for Informatics); DB100K derives from DBpedia (CC BY-SA 3.0 and GFDL); see LICENSES.md. The CC BY 4.0 licence of this item covers the files produced by the author (prompts assembly, answers, scores, analyses, documents). Third-party inputs keep their original licences: CoPCA, SPaRKLE and VANILLA files under MIT (notice in LICENSE-CoPCA.txt), YAGO3-10 under CC BY 3.0, DB100K and the facts it contributes under CC BY-SA 3.0 and GFDL (DBpedia). See LICENSES.md for each file. |
 | Funding | THIRDWAVE, Horizon Europe MSCA, Grant Agreement 101236394 |
-| References | the GitHub branch above; CoPCA, SPaRKLE and VANILLA repositories (github.com/SDM-TIB) |
-| Licence | CC BY-SA 4.0, because the package contains DB100K, derived from DBpedia under CC BY-SA 3.0, which allows a later version of the same licence; the MIT Licence of the code does not extend to the data |
+| Related materials | the GitHub branch above (IsSupplementTo); CoPCA, SPaRKLE and VANILLA repositories (github.com/SDM-TIB, References) |
+| Licence | CC BY 4.0 (figshare.com offers no CC BY-SA licence) for the files produced by the author; third-party inputs keep their licences, as stated in the description and in LICENSES.md |
 
 ## Files to upload
 
