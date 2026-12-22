@@ -1,0 +1,146 @@
+[
+  {
+    "source": "AMIE/data/energykg.nt",
+    "destination": "data/A/energykg.nt",
+    "sha256": "1e3dcc784739b1021697e1374b02438708eb0e22c1c5773ec968f93609fac989",
+    "bytes": 24241385
+  },
+  {
+    "source": "AMIE/data/energykg.tsv",
+    "destination": "data/A/energykg.tsv",
+    "sha256": "c8eb8a80a6fc64381c6920b9d4d632eaee7e662b3c68036fbb039e3b9f85c236",
+    "bytes": 12147937
+  },
+  {
+    "source": "AMIE/data/energykg_clean.tsv",
+    "destination": "data/A/energykg_clean.tsv",
+    "sha256": "b585737fb5c4198cb8ac8a53fd421e7c99514790afd36f55e0b75395ee30107d",
+    "bytes": 7685973
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/data/energykg.nt",
+    "destination": "data/B/energykg.nt",
+    "sha256": "1e3dcc784739b1021697e1374b02438708eb0e22c1c5773ec968f93609fac989",
+    "bytes": 24241385
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/data/energykg.tsv",
+    "destination": "data/B/energykg.tsv",
+    "sha256": "c8eb8a80a6fc64381c6920b9d4d632eaee7e662b3c68036fbb039e3b9f85c236",
+    "bytes": 12147937
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/data/energykg_clean.tsv",
+    "destination": "data/B/energykg_clean.tsv",
+    "sha256": "b585737fb5c4198cb8ac8a53fd421e7c99514790afd36f55e0b75395ee30107d",
+    "bytes": 7685973
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/data/thirdwave_ontology.ttl",
+    "destination": "data/B/thirdwave_ontology.ttl",
+    "sha256": "37e6d4fb7da6e6bf80516176fb26ff14718e3cde4585e02c61d7093cdf9c185f",
+    "bytes": 235611
+  },
+  {
+    "source": "AMIE/results/amie_rules/run_20261018_153346_088228/rules_filtered.tsv",
+    "destination": "results/A/01_amie/run_20261018_153346_088228/rules_filtered.tsv",
+    "sha256": "c764f8663cbda10d81403977828deec28bfa72c5d182837c644380efb69e8078",
+    "bytes": 1269329
+  },
+  {
+    "source": "AMIE/results/filtered/rules_selected.tsv",
+    "destination": "results/A/01_amie/selected/rules_selected.tsv",
+    "sha256": "da589ce9db990b8d6da2c61caf373943f83cf6ab4af6add3557763570e22e7bb",
+    "bytes": 98824
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/01_amie/run_20261202_104838_577247/rules_filtered.tsv",
+    "destination": "results/B/01_amie/run_20261202_104838_577247/rules_filtered.tsv",
+    "sha256": "340a926878ea1f6d6564c7bd2d6e0b2338f93a08ee2a3f21737b951a49786f27",
+    "bytes": 1269329
+  },
+  {
+    "source": "AMIE/results/brink_benchmark/questions_train.json",
+    "destination": "results/A/03_brink/benchmark/questions_train.json",
+    "sha256": "97704e86f85e36028d5b06da3c730e46b2b8b75cdcaacc05a7cb131e2c3fc49c",
+    "bytes": 4400453
+  },
+  {
+    "source": "AMIE/results/brink_benchmark/questions_val.json",
+    "destination": "results/A/03_brink/benchmark/questions_val.json",
+    "sha256": "60803c35a43b5f3631c7416da1c702abc5f6457b26170087fcb5abd265a27939",
+    "bytes": 557065
+  },
+  {
+    "source": "AMIE/results/brink_benchmark/questions_test.json",
+    "destination": "results/A/03_brink/benchmark/questions_test.json",
+    "sha256": "207d6053c68f7685722b7fc0389eb2947c42cfa0eb65953b22958aed039a8006",
+    "bytes": 557029
+  },
+  {
+    "source": "AMIE/results/brink_benchmark/incomplete_kg.tsv",
+    "destination": "results/A/03_brink/benchmark/incomplete_kg.tsv",
+    "sha256": "8260ccfec6f5f95354876ba85a14ca9ab4ca233231ddf3e3b5c963c021537c6f",
+    "bytes": 7255170
+  },
+  {
+    "source": "AMIE/results/experiments/held_out_rules/question_rule_split.jsonl",
+    "destination": "results/A/03_brink/held_out_rules/question_rule_split.jsonl",
+    "sha256": "5365e7e1c3f0b72c6ea5cab4d8ee12039482f74feaccddb63d059f879ab64d72",
+    "bytes": 4996573
+  },
+  {
+    "source": "AMIE/results/experiments/held_out_rules/train_nocot.jsonl",
+    "destination": "results/A/03_brink/held_out_rules/train_nocot.jsonl",
+    "sha256": "d6f4546fc41d4594daf3fa8e856f980c908691dac4c1ab8e2ff5614f7f3e8de2",
+    "bytes": 19542431
+  },
+  {
+    "source": "AMIE/results/experiments/held_out_rules/reference_answers.jsonl",
+    "destination": "results/A/03_brink/held_out_rules/reference_answers.jsonl",
+    "sha256": "518ea47fd486223119e1ee1e1f86d8b0cf7e6dbbf9082124fc18c886fd2756fc",
+    "bytes": 116838
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/benchmark/targets_train.json",
+    "destination": "results/B/03_brink/benchmark/targets_train.json",
+    "sha256": "246778af2aa0b994dbd3bc6ca9901631ecee5f3655709906b04a19bd347c2dd9",
+    "bytes": 9721308
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/benchmark/targets_val.json",
+    "destination": "results/B/03_brink/benchmark/targets_val.json",
+    "sha256": "c96a2cbc3c27213f88eeef5aea1db28a2c99d4e0ba3b2aef4512ea73c75c07ba",
+    "bytes": 1218624
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/benchmark/targets_test.json",
+    "destination": "results/B/03_brink/benchmark/targets_test.json",
+    "sha256": "e4f3895c6f35ad198eca73f474b7cafc7366552180d59be4df3b7fb607818759",
+    "bytes": 1231648
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/benchmark/incomplete_kg.tsv",
+    "destination": "results/B/03_brink/benchmark/incomplete_kg.tsv",
+    "sha256": "e03874fbf8c368977eb60a1dbe0acc6a94ffb19c5ef3a2a29cf4eebd785f80fb",
+    "bytes": 6670827
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/held_out_rules/question_rule_split.jsonl",
+    "destination": "results/B/03_brink/held_out_rules/question_rule_split.jsonl",
+    "sha256": "6135b31c8dd3350a9bdb4cc0454acfdabb8e8cb152a4f71e0d6e04fd2de224fc",
+    "bytes": 11569729
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/results/03_brink/generated/brink_questions_gpt-5.4_brink_random_direction_v3.jsonl",
+    "destination": "results/B/03_brink/generated/brink_questions_gpt-5.4_brink_random_direction_v3.jsonl",
+    "sha256": "151357f74b66bf51bd313004016b02cec0349016286a91a7ba37ca3917ef3acb",
+    "bytes": 2805325
+  },
+  {
+    "source": "ENERGY_KG_PIPELINE/data/thirdwave_ontology.ttl",
+    "destination": "data/A/thirdwave_ontology.ttl",
+    "sha256": "37e6d4fb7da6e6bf80516176fb26ff14718e3cde4585e02c61d7093cdf9c185f",
+    "bytes": 235611
+  }
+]
